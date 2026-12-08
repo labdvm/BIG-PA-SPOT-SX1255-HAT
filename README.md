@@ -2,7 +2,7 @@
 This is upgraded "Little PA" board with better RF-PA chip with more RF power
 - V1.5 refreshed
 - Added 1A fuse for the USB-C.
-- Changed mosfets BSS54 with DMP1045U for better Rds(on) on the 3.3V
+- Changed mosfets BSS84 with DMP1045U for better Rds(on) on the 3.3V
 - Changed the R41 from 62R to 47R for better Iref (TQP7M9106)
 - The L2,L3,L4,L5,L6 must be "wirewound" for better Q factor.
 - 40pin (2x20) RPI connector must be with long legs (do not use standard connector) !
