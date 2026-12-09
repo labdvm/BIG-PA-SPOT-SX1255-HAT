@@ -10,6 +10,7 @@ This is upgraded "Little PA" board with better RF-PA chip with more RF power
 - You can use custom made heatsink for the PA, the max. heatsink dimension is 44mm x 27mm.
 - Use M2 brass with 3mm height for the heatsink mounting and 21~24W/mK 4mm thermal pad for the RF chip.
 - The heatsink and cooler fan are mandatory !
+- For the USB-C power supply do not use Smart chargers, use simple power supply 5V/2A !
 
 - SAW Bandpass filter:
 - RX, TA0665A (https://www.aliexpress.com/item/1005011831789075.html?pdp_ext_f=%7B%22sku_id%22%3A%2212000056730460079%22%7D&sourceType=1&spm=a2g0o.wish-manage-home.0.0)
